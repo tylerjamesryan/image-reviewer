@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Local projects, sessions and exports
+/data/
+/export/
+/study-config/
+*.json
+!/example-project.json
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.csv
+
+# Review images, screenshots and distribution copies
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.zip
+/annotator-no-data/

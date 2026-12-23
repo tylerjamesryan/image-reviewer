@@ -1,0 +1,74 @@
+{
+  "id": "research",
+  "name": "Research review",
+  "fields": [
+    {
+      "id": "category",
+      "label": "Category",
+      "type": "single",
+      "required": true,
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "id": "tags",
+      "label": "Tags",
+      "type": "multi",
+      "required": true,
+      "options": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "rating",
+      "label": "Rating",
+      "type": "rating",
+      "required": true,
+      "min": "0.0",
+      "max": "1.0",
+      "interval": "0.1",
+      "style": "slider"
+    },
+    {
+      "id": "number",
+      "label": "Number",
+      "type": "numeric",
+      "required": false,
+      "integer": false
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "display": {
+    "filenames": true,
+    "options": true,
+    "progress": true,
+    "fit": true
+  },
+  "controls": {
+    "bindings": {
+      "previous_image": "Left",
+      "next_image": "Right",
+      "notes": "N",
+      "clear": "Backspace",
+      "undo": "Ctrl+Z"
+    },
+    "auto_advance": true,
+    "auto_image": true
+  },
+  "session": {
+    "reviewer_id": "",
+    "output_directory": "",
+    "filename_convention": "{project}_{reviewer}_annotations.csv",
+    "allow_incomplete": true
+  },
+  "ordering": "natural",
+  "recursive": false
+}
